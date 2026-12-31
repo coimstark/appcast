@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
     <channel>
-        <title>VITA Development</title>
+        <title>EULS Development</title>
         <item>
             <title>Version 0.1.0</title>
-            <description>🚀 Rilis Pertama VITA! 🚀
+            <description>🚀 Rilis Pertama EULS! 🚀
 
-Selamat datang di VITA (Versatile and Intelligent Tax Officer Assistant) - Aplikasi internal untuk Direktorat Jenderal Pajak.
+Selamat datang di EULS - Aplikasi internal untuk Direktorat Jenderal Pajak.
 
 ✨ Fitur Utama:
 • Dashboard informatif dengan statistik real-time
